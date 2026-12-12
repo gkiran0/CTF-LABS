@@ -4,7 +4,7 @@ HSBOX – Grunt is a hands-on Linux penetration testing lab focused on network e
 
 The objective was to identify exposed services, discover hidden information within an audio file, obtain access to a protected backup directory, recover SSH credentials, gain access to the target machine, and escalate privileges to root.
 
-🎯 Objectives
+Objectives
 
 Identify open ports and running services.
 
