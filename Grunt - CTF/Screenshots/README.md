@@ -120,18 +120,18 @@ Configured IPtables FORWARD and NAT MASQUERADE rules.
 
 On the Kali machine, added a route to the internal network through Kwibi.
 
-```bash
+
 sudo ip route add 10.10.10.0/24 via 10.0.0.240
-```
+
 <img width="1030" height="348" alt="Screenshot 2026-12-10 182534" src="https://github.com/user-attachments/assets/56170fdc-3a30-4f42-adb7-f290b15a72a4" />
 <img width="2318" height="1126" alt="Screenshot 2026-12-10 175849" src="https://github.com/user-attachments/assets/6746fdfb-9bdd-4b61-904c-795519da6d74" />
 
 
 Verified connectivity to Ferry using:
 
-```bash
+
 ping 10.10.10.9
-```
+
 <img width="1246" height="596" alt="Screenshot 2026-12-10 180134" src="https://github.com/user-attachments/assets/98f0e798-f689-499c-8ad0-eb1b26d97b79" />
 
 
@@ -141,9 +141,9 @@ Successfully established communication with the internal target through the pivo
 
 Performed an Nmap scan against the Ferry machine through the configured pivot route.
 
-```bash
+
 nmap -sV -sC -p- 10.10.10.9
-```
+
 <img width="1782" height="616" alt="Screenshot 2026-12-10 180025" src="https://github.com/user-attachments/assets/e4a6d144-7a63-4c55-bee1-bcdea460b066" />
 
 
@@ -156,7 +156,7 @@ nmap -sV -sC -p- 10.10.10.9
 
 The web application displayed the title:
 
-`The Three Amigos`
+The Three Amigos
 <img width="2560" height="1202" alt="Screenshot 2026-12-10 180843" src="https://github.com/user-attachments/assets/0fdd526c-0387-4b36-b5c2-0a7a7474b24d" />
 
 
@@ -166,27 +166,27 @@ Inspected the HTML, CSS, and JavaScript source code of the website.
 
 Identified the virtual hostname:
 
-`amigos.local`
+amigos.local
 
 Added the hostname to the Kali machine's `/etc/hosts` file.
 
-```bash
+
 sudo nano /etc/hosts
-```
+
 <img width="2186" height="802" alt="Screenshot 2026-12-10 182237" src="https://github.com/user-attachments/assets/8dcce5c0-4ea4-480a-933e-63e431efc3cd" />
 
 
 Added:
 
-```text
+
 10.10.10.9 amigos.local
-```
+
 
 Accessed the application using:
 
-```text
+
 http://amigos.local
-```
+
 <img width="2560" height="1206" alt="Screenshot 2026-12-10 180820" src="https://github.com/user-attachments/assets/0ce6fccf-3b0a-45e7-89c1-826db827689a" />
 
 
@@ -194,23 +194,22 @@ http://amigos.local
 
 Performed directory enumeration against the virtual host.
 
-```bash
-dirb http://amigos.local/
-```
 
-Identified the `/cgi-bin/` directory.
+dirb http://amigos.local/
+
+
+Identified the /cgi-bin/ directory.
 
 Further enumerated the directory for shell scripts:
 
-```bash
 dirb http://amigos.local/cgi-bin/ -X .sh
-```
+
 <img width="1346" height="1138" alt="Screenshot 2026-12-10 182325" src="https://github.com/user-attachments/assets/071dac9f-2cec-43ae-9c21-2b60fcad44fa" />
 
 
 **Discovered file:**
 
-`/cgi-bin/time.sh`
+/cgi-bin/time.sh
 
 The CGI script provided an opportunity to investigate the Shellshock vulnerability.
 
@@ -218,23 +217,22 @@ The CGI script provided an opportunity to investigate the Shellshock vulnerabili
 
 Used the Metasploit Shellshock module:
 
-```text
 exploit/multi/http/apache_mod_cgi_bash_env_exec
-```
+
 <img width="2560" height="1128" alt="Screenshot 2026-12-10 175231" src="https://github.com/user-attachments/assets/ffe11b3c-e49e-4544-8ee0-cadb1f0ecba2" />
 
 
 Configured the target information:
 
-- Target host: `10.10.10.9`
-- Virtual host: `amigos.local`
-- Target URI: `/cgi-bin/time.sh`
+- Target host: `10.10.10.9
+- Virtual host: `amigos.local
+- Target URI: `/cgi-bin/time.sh
 
 Executed the exploit against the vulnerable CGI script.
 
 Successfully obtained a Meterpreter session as:
 
-`www-data`
+www-data
 <img width="1794" height="1130" alt="Screenshot 2026-12-10 175251" src="https://github.com/user-attachments/assets/82fa8f61-30ac-4e65-a978-4e3098ae49c6" />
 
 
@@ -244,9 +242,9 @@ This provided initial access to the Ferry machine.
 
 Enumerated SUID binaries to identify possible privilege-escalation opportunities.
 
-```bash
+
 find / -perm -u=s 2>/dev/null
-```
+
 <img width="1338" height="794" alt="Screenshot 2026-12-10 175205" src="https://github.com/user-attachments/assets/e1bd59fa-fede-43ad-bddc-451a13858715" />
 
 
@@ -254,7 +252,7 @@ find / -perm -u=s 2>/dev/null
 
 An unusual SUID binary was discovered:
 
-`/opt/help`
+/opt/help
 <img width="954" height="292" alt="Screenshot 2026-12-10 175357" src="https://github.com/user-attachments/assets/f9ac713c-cf48-4e98-a8f5-f0d4155bdfbc" />
 
 
@@ -270,14 +268,14 @@ Modified the PATH environment variable so that the custom script was executed be
 
 The script used:
 
-```bash
+
 #!/bin/bash
 /bin/bash -p
-```
+
 <img width="1448" height="1072" alt="Screenshot 2026-12-10 175541" src="https://github.com/user-attachments/assets/21960ef4-4bac-4e56-94f6-e3dded53349c" />
 
 
-Executed the vulnerable `/opt/help` binary again.
+Executed the vulnerable /opt/help binary again.
 
 Successfully obtained a root shell on the Ferry machine.
 
@@ -285,15 +283,15 @@ Successfully obtained a root shell on the Ferry machine.
 
 Verified the current user:
 
-```bash
+
 whoami
-```
+
 
 **Output:**
 
-```text
+
 root
-```
+
 
 This confirmed successful privilege escalation on the Ferry machine.
 
@@ -301,19 +299,19 @@ This confirmed successful privilege escalation on the Ferry machine.
 
 Navigated to the root user's directory.
 
-```bash
+
 cd /root
 ls
 cat flag.txt
-```
+
 <img width="1280" height="422" alt="Screenshot 2026-12-10 175115" src="https://github.com/user-attachments/assets/7cede33b-698a-469a-8efa-b3fc2ceec8dc" />
 
 
 **Final Flag:**
 
-```text
+
 c07f0dd2ec9180a69b4e87712f073f64
-```
+
 
 Successfully retrieved the final flag.
 
