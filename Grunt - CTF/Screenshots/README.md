@@ -27,7 +27,7 @@ The objective was to gain initial access to the Kwibi machine, establish it as a
 
 | Detail | Information |
 |---|---|
-| Machine Name  = Ferry 
+| Machine Name  |Ferry | 
 | Pivot Host | Kwibi |
 | Operating System | Linux (Ubuntu) |
 | Pivot Host IP | `10.0.0.240` |
