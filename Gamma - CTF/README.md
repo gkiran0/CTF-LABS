@@ -65,21 +65,7 @@ IP forwarding and iptables rules are configured on Kwibi to route traffic betwee
 
 A route is added on the attacking machine through Kwibi:
 
-```bash
 sudo ip route add 10.10.10.0/24 via 10.0.0.240
-```
-
-Verify the route:
-
-```bash
-ip route get 10.10.10.9
-```
-
-Test connectivity to an internal host:
-
-```bash
-ping -c 4 10.10.10.9
-```
 
 This confirms that the internal network is reachable through the pivot machine.
 
