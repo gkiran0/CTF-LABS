@@ -1,6 +1,6 @@
 # Shiro – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Shiro is a Windows penetration testing lab focused on network enumeration, FTP credential discovery, file upload, web directory enumeration, and unauthenticated remote code execution.
 
@@ -10,7 +10,7 @@ Further web enumeration identifies a PHP Utility Belt application under the `/de
 
 The resulting Meterpreter session provides access as `SHIRO\Administrator`, allowing retrieval of the final flag without a separate privilege-escalation step.
 
-## 🎯 Objectives
+##  Objectives
 
 - Perform network and service enumeration.
 - Identify exposed FTP, HTTP, and other services.
@@ -24,7 +24,7 @@ The resulting Meterpreter session provides access as `SHIRO\Administrator`, allo
 - Obtain an Administrator-level Meterpreter session.
 - Retrieve the final flag.
 
-## 🖥️ Lab Information
+##  Lab Information
 
 | Category | Details |
 |---|---|
@@ -41,7 +41,7 @@ The resulting Meterpreter session provides access as `SHIRO\Administrator`, allo
 | Initial Access | FTP upload and web command execution |
 | Final Access | `SHIRO\Administrator` |
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - Kali Linux
 - Nmap
@@ -54,7 +54,7 @@ The resulting Meterpreter session provides access as `SHIRO\Administrator`, allo
 - PowerShell
 - Windows Command Prompt
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Port Scanning and Service Enumeration
 
@@ -298,7 +298,7 @@ type flag.txt
 03190f1993566f487d48a7fad56518b8
 ```
 
-## 🔐 Key Findings
+##  Key Findings
 
 | Finding | Description |
 |---|---|
@@ -310,7 +310,7 @@ type flag.txt
 | Payload Execution | PowerShell launched the uploaded reverse shell executable. |
 | Administrator Access | The resulting Meterpreter session ran as `SHIRO\Administrator`. |
 
-## 🧠 Skills Learned
+##  Skills Learned
 
 - Nmap port and service enumeration.
 - Windows service identification.
@@ -326,66 +326,3 @@ type flag.txt
 - Meterpreter session management.
 - Windows Administrator access verification.
 - Post-exploitation and flag retrieval.
-
-## 📸 Screenshots
-
-Suggested screenshot names for GitHub:
-
-```text
-Shiro/
-├── README.md
-├── Shiro.pdf
-└── Screenshots/
-    ├── 01-nmap-full-port-scan.png
-    ├── 02-web-server-credential-disclosure.png
-    ├── 03-msfvenom-payload-generation.png
-    ├── 04-ftp-login.png
-    ├── 05-ftp-payload-upload.png
-    ├── 06-dirb-directory-enumeration.png
-    ├── 07-php-utility-belt.png
-    ├── 08-php-command-execution.png
-    ├── 09-payload-location-discovery.png
-    ├── 10-powershell-payload-execution.png
-    ├── 11-metasploit-handler.png
-    ├── 12-meterpreter-session.png
-    ├── 13-administrator-identity.png
-    └── 14-final-flag.png
-```
-
-## ⚠️ Security Recommendations
-
-- Never expose usernames and passwords in public web pages.
-- Use strong, unique credentials for FTP accounts.
-- Disable FTP write access unless it is specifically required.
-- Prefer secure file-transfer protocols such as SFTP.
-- Restrict executable file uploads and validate uploaded content.
-- Protect administrative utilities with authentication and authorization.
-- Never allow unauthenticated applications to execute arbitrary PHP code.
-- Restrict PowerShell execution and monitor suspicious process creation.
-- Run web applications and FTP services with least-privileged accounts.
-- Monitor unusual executable uploads and outbound network connections.
-
-## 📁 Repository Structure
-
-```text
-Shiro/
-├── README.md
-├── Shiro.pdf
-└── Screenshots/
-    ├── 01-nmap-full-port-scan.png
-    ├── 02-web-server-credential-disclosure.png
-    ├── 03-msfvenom-payload-generation.png
-    └── ...
-```
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
-
-GitHub: [gkiran0](https://github.com/gkiran0)
-
-## ⚖️ Disclaimer
-
-This documentation is prepared for educational purposes and authorized cybersecurity lab practice only. The techniques demonstrated should only be used in systems and environments where explicit permission has been granted.
