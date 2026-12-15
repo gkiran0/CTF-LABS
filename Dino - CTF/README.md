@@ -1,12 +1,12 @@
-# DINO – Cybersecurity Lab
+DINO – Cybersecurity Lab
 
-## 📌 Overview
+** Overview **
 
 Dino is a hands-on Linux penetration testing lab focused on network enumeration, web directory discovery, backup file analysis, password cracking, Content Management System (CMS) exploitation, reverse shell access, Linux privilege enumeration, and privilege escalation through the Dirty Pipe vulnerability (CVE-2022-0847).
 
 The objective was to identify exposed services, discover a publicly accessible backup directory, extract credentials from a password-protected ZIP archive, obtain access to the Textpattern CMS, upload and execute a PHP reverse shell, gain initial access as the www-data user, investigate the Linux kernel version, identify the Dirty Pipe vulnerability, and obtain root access.
 
-## 🎯 Objectives
+** Objectives **
 
 - Identify open ports and running services.
 - Perform network and service version enumeration.
@@ -27,7 +27,7 @@ The objective was to identify exposed services, discover a publicly accessible b
 - Perform privilege escalation through a vulnerable SUID binary.
 - Obtain root access and retrieve the final flag.
 
-## 🖥️ Lab Information
+** Lab Information **
 
 | Detail | Information |
 |---|---|
@@ -51,7 +51,7 @@ The objective was to identify exposed services, discover a publicly accessible b
 | Vulnerable SUID Binary | /usr/bin/passwd |
 | Final Access | Root |
 
-## 🛠️ Tools Used
+** Tools Used **
 
 - Nmap – Network and port scanning
 - DIRB – Web directory enumeration
@@ -68,7 +68,7 @@ The objective was to identify exposed services, discover a publicly accessible b
 - GCC – Exploit compilation
 - Linux Commands – System and user enumeration
 
-## 🔍 Methodology
+** Methodology **
 
 ### 1. Network Enumeration – Nmap
 
@@ -387,38 +387,7 @@ f33d3d62f1a35a72ab444fc7aee266b2
 
 The final flag was successfully retrieved.
 
-## 📸 Screenshots
-
-Recommended evidence to include in the GitHub repository:
-
-1. Nmap port scan and service version detection.
-2. DIRB directory enumeration.
-3. Backup directory listing.
-4. dump.zip discovery.
-5. Zip2John hash extraction.
-6. John the Ripper password cracking.
-7. ZIP archive extraction.
-8. Recovered Textpattern credentials.
-9. Textpattern CMS login page.
-10. Successful CMS authentication.
-11. PHP reverse shell preparation.
-12. Textpattern Files section.
-13. PHP reverse shell upload.
-14. Uploaded shell.php file.
-15. Netcat listener.
-16. Successful reverse shell connection.
-17. Initial www-data shell access.
-18. LinPEAS execution.
-19. Linux kernel version identification.
-20. SearchSploit Dirty Pipe result.
-21. Dirty Pipe exploit transfer.
-22. GCC compilation error.
-23. Successful C99 exploit compilation.
-24. Dirty Pipe exploit execution.
-25. Root shell verification.
-26. Final flag discovery.
-
-## 📚 Key Skills Demonstrated
+** Key Skills Demonstrated **
 
 - Network Enumeration
 - Nmap Port Scanning
@@ -444,27 +413,3 @@ Recommended evidence to include in the GitHub repository:
 - Linux Privilege Escalation
 - Root Access Verification
 - Security Documentation
-
-## ⚠️ Security Findings
-
-| Finding | Security Impact |
-|---|---|
-| Exposed backup directory | May expose sensitive backup files. |
-| Directory listing enabled | Allows unauthorized browsing of directory contents. |
-| Weak ZIP archive password | May allow unauthorized access to stored credentials. |
-| Exposed Textpattern CMS administration | Provides an attack surface for unauthorized access. |
-| Unrestricted CMS file upload | May allow malicious PHP file uploads and remote code execution. |
-| Vulnerable Linux kernel | Dirty Pipe may allow local privilege escalation. |
-| Vulnerable SUID binary exploitation | May result in unauthorized root-level access. |
-
-## ⚠️ Disclaimer
-
-This project was performed in a controlled cybersecurity training environment for educational purposes.
-
-All security testing should be conducted only on systems you own or have explicit authorization to assess.
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
