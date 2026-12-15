@@ -1,12 +1,12 @@
 # PRISON – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Prison is a hands-on Linux penetration testing lab focused on network enumeration, SMB service analysis, MySQL authentication testing, password hash cracking, SSH authentication, restricted shell analysis, and Linux privilege escalation through a misconfigured SUID Wget binary.
 
 The objective was to identify exposed services, enumerate valid usernames through SMB, discover MySQL credentials using Medusa, extract and crack a user's MD5 password hash, obtain SSH access as the harry user, bypass the restricted Bash environment, identify a vulnerable SUID binary, exploit Wget's file overwrite capability to modify `/etc/passwd`, create a root-privileged user, and obtain root access.
 
-## 🎯 Objectives
+##  Objectives
 
 - Identify open ports and running services.
 - Perform network enumeration using Nmap.
@@ -28,7 +28,7 @@ The objective was to identify exposed services, enumerate valid usernames throug
 - Obtain root access.
 - Retrieve the final flag.
 
-## 🖥️ Lab Information
+##  Lab Information
 
 | Detail | Information |
 |---|---|
@@ -57,7 +57,7 @@ The objective was to identify exposed services, enumerate valid usernames throug
 | Final Access | Root |
 | Final Flag | e0b0e426497fb96946dfb636c2ece39a |
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - Nmap – Network and port scanning
 - Enum4linux – SMB user and share enumeration
@@ -74,7 +74,7 @@ The objective was to identify exposed services, enumerate valid usernames throug
 - `/etc/passwd` – Linux account management
 - Bash – Shell access and privilege verification
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Network Enumeration – Nmap
 
@@ -415,37 +415,7 @@ e0b0e426497fb96946dfb636c2ece39a
 
 The final flag was successfully retrieved.
 
-## 📸 Screenshots
-
-Recommended evidence to include in the GitHub repository:
-
-1. Nmap port scan.
-2. Open ports and service identification.
-3. Enum4linux SMB enumeration.
-4. Discovered harry username.
-5. SMB share enumeration.
-6. Medusa MySQL password auditing.
-7. Successful MySQL credentials.
-8. MySQL database authentication.
-9. User table enumeration.
-10. Extracted MD5 password hash.
-11. CrackStation password recovery.
-12. Recovered harry credentials.
-13. SSH authentication.
-14. Initial harry shell access.
-15. `/etc/passwd` restricted shell identification.
-16. chsh shell modification.
-17. Successful Bash shell access.
-18. SUID binary enumeration.
-19. SUID Wget identification.
-20. Modified passwd file preparation.
-21. Local HTTP server.
-22. Wget file overwrite operation.
-23. New kiran account verification.
-24. Root access verification.
-25. Final flag discovery.
-
-## 📚 Key Skills Demonstrated
+## Key Skills Demonstrated
 
 - Network Enumeration
 - Nmap Port Scanning
@@ -475,7 +445,7 @@ Recommended evidence to include in the GitHub repository:
 - Post-Exploitation
 - Security Documentation
 
-## ⚠️ Security Findings
+##  Security Findings
 
 | Finding | Security Impact |
 |---|---|
@@ -488,15 +458,3 @@ Recommended evidence to include in the GitHub repository:
 | SUID-enabled Wget | May allow unauthorized modification of privileged system files. |
 | Writable system account configuration through SUID Wget | Can enable creation of unauthorized root-level accounts. |
 | Improper SUID permissions | May result in complete system compromise. |
-
-## ⚠️ Disclaimer
-
-This project was performed in a controlled cybersecurity training environment for educational purposes.
-
-All security testing should be conducted only on systems you own or have explicit authorization to assess.
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
