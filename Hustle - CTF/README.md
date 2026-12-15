@@ -485,7 +485,7 @@ The final flag was successfully retrieved.
 - Linux Root Access Verification
 - Security Documentation
 
-## ⚠️ Security Findings
+##  Security Findings
 
 | Finding | Security Impact |
 |---|---|
@@ -497,5 +497,3 @@ The final flag was successfully retrieved.
 | Exposed SSH private key | May allow unauthorized account access if the key is compromised. |
 | Weak SSH key passphrase | Allows offline passphrase recovery through password auditing. |
 | Unrestricted sudo access to Perl | May allow privilege escalation to root. |
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
