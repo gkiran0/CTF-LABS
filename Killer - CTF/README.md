@@ -1,12 +1,12 @@
 # KILLER – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Killer is a hands-on Windows penetration testing lab focused on network enumeration, Jenkins authentication testing, web application exploitation, remote code execution, and Windows privilege escalation through the SeImpersonatePrivilege permission.
 
 The objective was to identify exposed network services, discover a Jenkins CI server, obtain valid login credentials through password auditing, exploit the Jenkins Script Console to achieve remote code execution, establish a Meterpreter session, investigate Windows privileges, escalate access to NT AUTHORITY\SYSTEM, and retrieve the final flag.
 
-## 🎯 Objectives
+##  Objectives
 
 - Identify open ports and running services.
 - Perform network enumeration using Nmap.
@@ -25,7 +25,7 @@ The objective was to identify exposed network services, discover a Jenkins CI se
 - Obtain NT AUTHORITY\SYSTEM access.
 - Navigate the Windows filesystem and retrieve the final flag.
 
-## 🖥️ Lab Information
+##  Lab Information
 
 | Detail | Information |
 | ------------------- | -------------------------------- |
@@ -46,7 +46,7 @@ The objective was to identify exposed network services, discover a Jenkins CI se
 
 **Note:** The system information section of the original report lists the hostname as Unfold and the operating system as Linux. However, the Nmap enumeration and exploitation sections identify the target as KILLER running Windows Server 2019. The README follows the findings from the actual enumeration and exploitation stages.
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - **Nmap** – Network scanning and service enumeration
 - **FFUF** – Web application authentication testing
@@ -57,7 +57,7 @@ The objective was to identify exposed network services, discover a Jenkins CI se
 - **Windows Command Prompt** – Filesystem enumeration
 - **Linux Commands** – Attacker-side operations and enumeration
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Network Enumeration – Nmap
 
