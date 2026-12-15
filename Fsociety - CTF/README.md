@@ -1,12 +1,12 @@
 # FSOCIETY – Cybersecurity Lab
 
-## 📌 Overview
+## Overview
 
 Fsociety is a hands-on Linux penetration testing lab focused on network enumeration, FTP service analysis, web directory discovery, password-protected archive analysis, image steganography, SSH password auditing, and Linux privilege escalation through misconfigured cron jobs.
 
 The objective was to identify exposed services, discover hidden web directories, retrieve a password-protected ZIP archive, extract hidden information from JPEG images, identify valid SSH credentials using Hydra, gain SSH access as the elliot user, investigate scheduled cron jobs, exploit a writable root-executed script, and obtain root access.
 
-## 🎯 Objectives
+## Objectives
 
 - Identify open ports and running services.
 - Enumerate FTP, SSH, and HTTP services.
@@ -29,7 +29,7 @@ The objective was to identify exposed services, discover hidden web directories,
 - Exploit the cron job misconfiguration.
 - Obtain root access and retrieve the final flag.
 
-## 🖥️ Lab Information
+## Lab Information
 
 | Detail | Information |
 |---|---|
@@ -51,7 +51,7 @@ The objective was to identify exposed services, discover hidden web directories,
 | Vulnerable Script | /etc/superuser |
 | Final Access | Root |
 
-## 🛠️ Tools Used
+## Tools Used
 
 - Nmap – Network and port scanning
 - FTP – File transfer service enumeration
@@ -69,7 +69,7 @@ The objective was to identify exposed services, discover hidden web directories,
 - Cron – Scheduled task analysis
 - Bash – Privilege escalation analysis
 
-## 🔍 Methodology
+## Methodology
 
 ### 1. Network Enumeration – Nmap
 
@@ -486,39 +486,7 @@ b1b968b37519ad1daa6408188649263d
 
 The final flag was successfully retrieved.
 
-## 📸 Screenshots
-
-Recommended evidence to include in the GitHub repository:
-
-1. Nmap port scan and service detection.
-2. FTP anonymous login identification.
-3. Apache default webpage on port 8247.
-4. DIRB directory enumeration.
-5. Tracks directory listing.
-6. clue1 file contents.
-7. mr.robot directory listing.
-8. characters.zip discovery.
-9. Zip2John hash extraction.
-10. John the Ripper password cracking.
-11. ZIP archive extraction.
-12. Extracted five JPEG images.
-13. Steghide image analysis.
-14. StegSeek hidden file extraction.
-15. Extracted clue and data files.
-16. CyberChef hexadecimal decoding.
-17. Mr. Robot character image analysis.
-18. Custom wordlist creation.
-19. Hydra SSH password auditing.
-20. Successful SSH credential discovery.
-21. SSH authentication as elliot.
-22. System-wide crontab enumeration.
-23. /etc/superuser script permission analysis.
-24. Writable cron script modification.
-25. SUID Bash creation.
-26. Root shell verification.
-27. Final flag discovery.
-
-## 📚 Key Skills Demonstrated
+## Key Skills Demonstrated
 
 - Network Enumeration
 - Nmap Port Scanning
@@ -548,7 +516,7 @@ Recommended evidence to include in the GitHub repository:
 - Root Access Verification
 - Security Documentation
 
-## ⚠️ Security Findings
+##  Security Findings
 
 | Finding | Security Impact |
 |---|---|
@@ -560,15 +528,3 @@ Recommended evidence to include in the GitHub repository:
 | Weak SSH password | May allow unauthorized SSH authentication through password guessing. |
 | Writable root-executed cron script | May allow low-privileged users to execute commands as root. |
 | Improper script permissions | Can lead to complete system compromise. |
-
-## ⚠️ Disclaimer
-
-This project was performed in a controlled cybersecurity training environment for educational purposes.
-
-All security testing should be conducted only on systems you own or have explicit authorization to assess.
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
