@@ -1,12 +1,12 @@
 # SINK – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Sink is a hands-on Windows penetration testing lab focused on network enumeration, MSSQL service analysis, password auditing, database authentication, remote code execution, Windows privilege enumeration, and privilege escalation through SeImpersonatePrivilege.
 
 The objective was to identify exposed Windows services, discover the MSSQL service running on port 1433, perform password auditing against the SQL Server administrator account using Hydra, obtain valid MSSQL credentials, access the database using Impacket, execute operating system commands through the `xp_cmdshell` procedure, establish a Meterpreter session, identify SeImpersonatePrivilege, escalate privileges using Named Pipe Impersonation, and obtain NT AUTHORITY\SYSTEM access.
 
-## 🎯 Objectives
+##  Objectives
 
 - Identify open ports and running services.
 - Perform full TCP port scanning using Nmap.
@@ -32,7 +32,7 @@ The objective was to identify exposed Windows services, discover the MSSQL servi
 - Navigate to the Administrator desktop.
 - Retrieve the final flag.
 
-## 🖥️ Lab Information
+##  Lab Information
 
 | Detail | Information |
 |---|---|
@@ -62,7 +62,7 @@ The objective was to identify exposed Windows services, discover the MSSQL servi
 | Final Flag Location | Administrator Desktop |
 | Final Flag | 967e60f951df6fe4c036e9fca9987494 |
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - Nmap – Network and port scanning
 - Hydra – MSSQL password auditing
@@ -82,7 +82,7 @@ The objective was to identify exposed Windows services, discover the MSSQL servi
 - getsystem – Privilege escalation
 - Windows CMD – System and file enumeration
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Network Enumeration – Nmap
 
@@ -452,36 +452,7 @@ cat flag.txt.txt
 
 The final flag was successfully retrieved from the Administrator desktop.
 
-## 📸 Screenshots
-
-Recommended evidence to include in the GitHub repository:
-
-1. Nmap full TCP port scan.
-2. Windows open ports and service identification.
-3. MSSQL service identification on port 1433.
-4. MSSQL `sa` account research.
-5. Hydra MSSQL password auditing.
-6. Successful credential discovery.
-7. Impacket MSSQL authentication.
-8. SQL Server instance identification.
-9. Database enumeration.
-10. MSFvenom payload generation.
-11. Python HTTP server execution.
-12. SQL xp_cmdshell payload download.
-13. Payload execution through xp_cmdshell.
-14. Metasploit multi-handler configuration.
-15. Successful Meterpreter session.
-16. getuid output showing MSSQL service account.
-17. winPEASany.exe download and enumeration.
-18. SeImpersonatePrivilege identification.
-19. Meterpreter getsystem execution.
-20. Named Pipe Impersonation success.
-21. getuid output showing NT AUTHORITY\SYSTEM.
-22. Administrator desktop enumeration.
-23. flag.txt.txt discovery.
-24. Final flag retrieval.
-
-## 📚 Key Skills Demonstrated
+##  Key Skills Demonstrated
 
 - Network Enumeration
 - Nmap Port Scanning
@@ -515,7 +486,7 @@ Recommended evidence to include in the GitHub repository:
 - Windows Post-Exploitation
 - Security Documentation
 
-## ⚠️ Security Findings
+##  Security Findings
 
 | Finding | Security Impact |
 |---|---|
@@ -526,15 +497,3 @@ Recommended evidence to include in the GitHub repository:
 | SQL Server service account privileges | May provide opportunities for local privilege escalation. |
 | SeImpersonatePrivilege enabled | Can provide a potential privilege escalation opportunity through token impersonation. |
 | Successful Named Pipe Impersonation | Allows escalation to NT AUTHORITY\SYSTEM in this lab. |
-
-## ⚠️ Disclaimer
-
-This project was performed in a controlled cybersecurity training environment for educational purposes.
-
-All security testing should be conducted only on systems you own or have explicit authorization to assess.
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Windows Security
