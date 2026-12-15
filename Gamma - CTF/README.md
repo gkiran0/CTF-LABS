@@ -1,6 +1,6 @@
 # Gamma – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Gamma is a Linux penetration testing lab focused on internal network pivoting, web application enumeration, file upload vulnerabilities, reverse shell access, SSH tunnelling, password auditing, and Linux privilege escalation.
 
@@ -8,7 +8,7 @@ The assessment begins by accessing an internal network through the Kwibi machine
 
 Further enumeration reveals an SSH service bound to localhost. A reverse SSH tunnel is established to access the service, and Hydra is used to identify valid SSH credentials. Finally, a writable Python standard library module is abused through a sudo-permitted Python script to obtain root access.
 
-## 🎯 Objectives
+## Objectives
 
 - Understand internal network pivoting and routing.
 - Enumerate services on an internal Linux host.
@@ -21,7 +21,7 @@ Further enumeration reveals an SSH service bound to localhost. A reverse SSH tun
 - Exploit a writable Python library module for privilege escalation.
 - Retrieve the final flag.
 
-## 🖥️ Lab Information
+## Lab Information
 
 | Category | Details |
 |---|---|
@@ -39,7 +39,7 @@ Further enumeration reveals an SSH service bound to localhost. A reverse SSH tun
 | User Access | `ratan` |
 | Final Access | `root` |
 
-## 🛠️ Tools Used
+## Tools Used
 
 - Kali Linux
 - Nmap
@@ -50,7 +50,7 @@ Further enumeration reveals an SSH service bound to localhost. A reverse SSH tun
 - Python 3.4
 - Linux command-line utilities
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Internal Network Pivoting
 
@@ -290,7 +290,7 @@ cat flag.txt
 60fcc5c782b4e8a85863d9605fada7fd
 ```
 
-## 🔐 Key Findings
+## Key Findings
 
 | Finding | Description |
 |---|---|
@@ -302,7 +302,7 @@ cat flag.txt
 | Writable Python Library | The `base64.py` module was writable and imported by the privileged Python process. |
 | Root Privilege Escalation | The modified module executed code with root privileges. |
 
-## 🧠 Skills Learned
+##  Skills Learned
 
 - Internal network pivoting and routing.
 - IP forwarding and iptables concepts.
@@ -319,65 +319,3 @@ cat flag.txt
 - Python module import behavior.
 - Linux privilege escalation.
 - Post-exploitation and flag retrieval.
-
-## 📸 Screenshots
-
-Suggested screenshot organization:
-
-```text
-Gamma/
-├── 01-kwibi-pivoting.png
-├── 02-internal-network-route.png
-├── 03-nmap-scan.png
-├── 04-dirb-enumeration.png
-├── 05-cutenews-login.png
-├── 06-user-registration.png
-├── 07-cutenews-dashboard.png
-├── 08-php-reverse-shell.png
-├── 09-avatar-upload.png
-├── 10-www-data-shell.png
-├── 11-local-service-enumeration.png
-├── 12-reverse-ssh-tunnel.png
-├── 13-ssh-port-forwarding.png
-├── 14-hydra-ssh-credentials.png
-├── 15-sudo-permissions.png
-├── 16-writable-base64-module.png
-├── 17-python-privilege-escalation.png
-└── 18-root-flag.png
-```
-
-## ⚠️ Security Recommendations
-
-- Restrict access to internal network segments using appropriate firewall rules.
-- Validate uploaded files by checking their content and file signatures, not only their extensions.
-- Prevent execution of uploaded files in web-accessible directories.
-- Use strong, unique passwords and enforce account lockout or rate limiting.
-- Restrict SSH access to trusted interfaces and networks.
-- Apply least-privilege sudo permissions.
-- Ensure system libraries and Python modules are owned by trusted administrative accounts and are not writable by unprivileged users.
-- Keep operating systems, web applications, and dependencies updated.
-
-## 📁 Repository Structure
-
-```text
-Gamma/
-├── README.md
-├── gamma.pdf
-└── Screenshots/
-    ├── 01-kwibi-pivoting.png
-    ├── 02-internal-network-route.png
-    ├── 03-nmap-scan.png
-    └── ...
-```
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
-
-GitHub: [gkiran0](https://github.com/gkiran0)
-
-## ⚖️ Disclaimer
-
-This documentation is prepared for educational purposes and authorized cybersecurity lab practice only. The techniques demonstrated should only be used in systems and environments where explicit permission has been granted.
