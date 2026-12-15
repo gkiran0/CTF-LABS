@@ -1,6 +1,6 @@
 # Kwibi – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Kwibi is a Linux penetration testing lab focused on network enumeration, Local File Inclusion (LFI), log poisoning, PHP command execution, reverse shell access, Linux privilege escalation, and cron job misconfiguration.
 
@@ -8,7 +8,7 @@ The assessment begins with identifying exposed FTP, HTTP, and SSH services. Web 
 
 During privilege escalation, a root cron job is found executing a command named `evolve` without an absolute path. Since the cron environment searches `/opt` before standard system directories, placing a malicious executable in `/opt` allows code execution as root.
 
-## 🎯 Objectives
+##  Objectives
 
 - Perform network and service enumeration.
 - Identify hidden web application paths.
@@ -20,7 +20,7 @@ During privilege escalation, a root cron job is found executing a command named 
 - Exploit PATH hijacking for privilege escalation.
 - Retrieve the final flag.
 
-## 🖥️ Lab Information
+##  Lab Information
 
 | Category | Details |
 |---|---|
@@ -36,7 +36,7 @@ During privilege escalation, a root cron job is found executing a command named 
 | Initial Access | `www-data` |
 | Final Access | `root` |
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - Kali Linux
 - Nmap
@@ -49,7 +49,7 @@ During privilege escalation, a root cron job is found executing a command named 
 - Python HTTP Server
 - Linux command-line utilities
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Port Scanning and Service Enumeration
 
@@ -324,7 +324,7 @@ cat flag.txt
 d7fccba57f4456a4724fb1dd7f17342a
 ```
 
-## 🔐 Key Findings
+##  Key Findings
 
 | Finding | Description |
 |---|---|
@@ -337,7 +337,7 @@ d7fccba57f4456a4724fb1dd7f17342a
 | PATH Hijacking | A malicious executable in `/opt` was executed by the root cron job. |
 | Root Access | A reverse Meterpreter session was obtained with root privileges. |
 
-## 🧠 Skills Learned
+##  Skills Learned
 
 - Nmap network scanning.
 - Service and version enumeration.
@@ -356,67 +356,4 @@ d7fccba57f4456a4724fb1dd7f17342a
 - msfvenom payload generation.
 - Metasploit reverse handler configuration.
 - Linux privilege escalation.
-
-## 📸 Screenshots
-
-Suggested screenshot names for GitHub:
-
-```text
-Kwibi/
-├── README.md
-├── kwibi.pdf
-└── Screenshots/
-    ├── 01-nmap-port-scan.png
-    ├── 02-apache-default-page.png
-    ├── 03-robots-txt-enumeration.png
-    ├── 04-dirb-directory-enumeration.png
-    ├── 05-secrets-php-page.png
-    ├── 06-lfi-etc-passwd.png
-    ├── 07-ssh-auth-log-enumeration.png
-    ├── 08-php-payload-preparation.png
-    ├── 09-hydra-log-poisoning.png
-    ├── 10-reverse-shell-listener.png
-    ├── 11-www-data-shell.png
-    ├── 12-suid-enumeration.png
-    ├── 13-crontab-enumeration.png
-    ├── 14-msfvenom-payload-generation.png
-    ├── 15-payload-download-and-path.png
-    ├── 16-metasploit-handler.png
-    └── 17-root-flag.png
-```
-
-## ⚠️ Security Recommendations
-
-- Restrict user-controlled file inclusion and use strict allowlists for permitted files.
-- Never include authentication logs or other user-controlled files as PHP source code.
-- Prevent attacker-controlled input from being interpreted as executable code.
-- Apply SSH authentication rate limiting and strong password policies.
-- Use absolute executable paths in cron jobs.
-- Ensure cron-related directories are not writable by unprivileged users.
-- Restrict write permissions on sensitive system directories such as `/opt`.
-- Monitor scheduled jobs and investigate unexpected executable files.
-
-## 📁 Repository Structure
-
-```text
-Kwibi/
-├── README.md
-├── kwibi.pdf
-└── Screenshots/
-    ├── 01-nmap-port-scan.png
-    ├── 02-apache-default-page.png
-    ├── 03-robots-txt-enumeration.png
-    └── ...
-```
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
-
-GitHub: [gkiran0](https://github.com/gkiran0)
-
-## ⚖️ Disclaimer
-
 This documentation is prepared for educational purposes and authorized cybersecurity lab practice only. The techniques demonstrated should only be used in systems and environments where explicit permission has been granted.
