@@ -203,7 +203,9 @@ These images were investigated for hidden information.
 Inspected the extracted JPEG images using Steghide.
 
 steghide info char3.jpeg
+
 <img width="486" height="192" alt="Screenshot 2026-11-25 112156" src="https://github.com/user-attachments/assets/41bcc0ff-1f6d-4c4a-a5f9-0896b2afec1a" />
+
 <img width="534" height="170" alt="Screenshot 2026-11-25 112134" src="https://github.com/user-attachments/assets/aa90fcfe-6399-4f03-bfe5-895f7fd5ddc6" />
 
 The investigation identified hidden embedded files in two images:
