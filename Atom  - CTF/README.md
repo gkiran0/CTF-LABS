@@ -262,9 +262,7 @@ type flag.txt
 
 **Final Flag:**
 
-```text
 55f6e3a2b3bb12b83432bf090e53fedc
-```
 
 Successfully retrieved the final flag and completed the Atom penetration testing lab.
 
