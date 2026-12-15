@@ -1,12 +1,12 @@
 # TUSSLE – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Tussle is a hands-on Linux penetration testing lab focused on network enumeration, web application analysis, hidden directory discovery, Base64 decoding, credential discovery, Local File Inclusion (LFI), command injection, reverse shell exploitation, Linux privilege enumeration, and privilege escalation through misconfigured sudo permissions.
 
 The objective was to identify exposed services, discover hidden information within JavaScript source code, decode Base64-encoded data to identify a hidden directory, enumerate sensitive files, discover usernames and passwords, exploit a vulnerable PHP parameter to execute system commands, establish a reverse shell as the `www-data` user, obtain SSH access as `kushak`, identify unrestricted sudo permissions, modify `/etc/passwd`, create a root-privileged user, and obtain root access.
 
-## 🎯 Objectives
+##  Objectives
 
 - Identify open ports and running services.
 - Perform network enumeration using Nmap.
@@ -35,7 +35,7 @@ The objective was to identify exposed services, discover hidden information with
 - Obtain root access.
 - Retrieve the final flag.
 
-## 🖥️ Lab Information
+##  Lab Information
 
 | Detail | Information |
 |---|---|
@@ -67,7 +67,7 @@ The objective was to identify exposed services, discover hidden information with
 | Final Access | Root |
 | Final Flag | 26fb4c4fe3447b824662fd3bdde8933d |
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - Nmap – Network and port scanning
 - DirBuster – Web directory enumeration
@@ -85,7 +85,7 @@ The objective was to identify exposed services, discover hidden information with
 - /etc/passwd – Linux account management
 - Bash – Shell access and privilege verification
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Network Enumeration – Nmap
 
@@ -583,41 +583,7 @@ cat flag.txt
 
 The final flag was successfully retrieved.
 
-## 📸 Screenshots
-
-Recommended evidence to include in the GitHub repository:
-
-1. Nmap port scan.
-2. Apache default webpage.
-3. DirBuster directory enumeration.
-4. Discovered foo.js file.
-5. JavaScript source code analysis.
-6. Base64 decoding process.
-7. Hidden floatingintheether directory.
-8. DIRB targeted directory enumeration.
-9. testing.php discovery.
-10. users.txt discovery.
-11. Extracted usernames and passwords.
-12. PHP filename parameter testing.
-13. Command injection using ip a.
-14. Netcat reverse shell listener.
-15. Successful reverse shell connection.
-16. Initial www-data access.
-17. /etc/passwd enumeration.
-18. Kushak user discovery.
-19. SSH authentication as kushak.
-20. Sudo privilege enumeration.
-21. Unrestricted root sudo permission.
-22. OpenSSL SHA-512 password hash generation.
-23. Modified passwd file preparation.
-24. Python HTTP server.
-25. Wget file download.
-26. /etc/passwd replacement.
-27. New kiran user verification.
-28. Root access verification.
-29. Final flag discovery.
-
-## 📚 Key Skills Demonstrated
+##  Key Skills Demonstrated
 
 - Network Enumeration
 - Nmap Port Scanning
@@ -650,7 +616,7 @@ Recommended evidence to include in the GitHub repository:
 - Post-Exploitation
 - Security Documentation
 
-## ⚠️ Security Findings
+##  Security Findings
 
 | Finding | Security Impact |
 |---|---|
@@ -663,15 +629,3 @@ Recommended evidence to include in the GitHub repository:
 | Credential reuse | Allows discovered credentials to be reused for SSH authentication. |
 | Unrestricted sudo permissions | Allows complete root privilege escalation. |
 | Insecure modification of /etc/passwd | Allows creation of unauthorized root-equivalent accounts. |
-
-## ⚠️ Disclaimer
-
-This project was performed in a controlled cybersecurity training environment for educational purposes.
-
-All security testing should be conducted only on systems you own or have explicit authorization to assess.
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
