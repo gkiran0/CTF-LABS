@@ -76,6 +76,7 @@ The objective was to identify exposed services, discover hidden web directories,
 Started with an Nmap scan against the target to identify open ports and running services.
 
 nmap 10.10.2.13
+
 <img width="724" height="418" alt="Screenshot 2026-11-25 112345" src="https://github.com/user-attachments/assets/934aab8d-6d3d-4fc1-b8a4-d1ba38ea0483" />
 
 The scan identified three open TCP ports:
