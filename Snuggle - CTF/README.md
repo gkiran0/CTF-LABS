@@ -1,12 +1,12 @@
 # SNUGGLE – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Snuggle is a hands-on Linux penetration testing lab focused on network enumeration, web application analysis, HTTP Basic Authentication testing, unrestricted file upload vulnerabilities, PHP reverse shell exploitation, Linux privilege enumeration, sudo permission misconfiguration, and privilege escalation through LXD container abuse.
 
 The objective was to identify exposed services, discover hidden web directories, access the application's administration area using weak HTTP Basic Authentication credentials, bypass file upload restrictions using the `.phtml` extension, obtain a reverse shell as the low-privileged `www-data` user, exploit a misconfigured sudo permission to gain access as `john`, identify LXD group membership, investigate privileged container configurations, access the host filesystem through an LXD container, and obtain root access.
 
-## 🎯 Objectives
+##  Objectives
 
 - Identify open ports and running services.
 - Perform network enumeration using Nmap.
@@ -32,7 +32,7 @@ The objective was to identify exposed services, discover hidden web directories,
 - Obtain root access through LXD container execution.
 - Retrieve the final flag.
 
-## 🖥️ Lab Information
+##  Lab Information
 
 | Detail | Information |
 |---|---|
@@ -64,7 +64,7 @@ The objective was to identify exposed services, discover hidden web directories,
 | Final Access | Root |
 | Final Flag | 0d6a59b46437df70ab6c2b9b3bef717f |
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - Nmap – Network and port scanning
 - DIRB – Web directory enumeration
@@ -82,7 +82,7 @@ The objective was to identify exposed services, discover hidden web directories,
 - LXD – Linux container management
 - Linux Shell – Privilege escalation and post-exploitation
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Network Enumeration – Nmap
 
@@ -496,37 +496,7 @@ cat flag.txt
 
 The final flag was successfully retrieved.
 
-## 📸 Screenshots
-
-Recommended evidence to include in the GitHub repository:
-
-1. Nmap port scan.
-2. Open ports and service identification.
-3. DIRB directory enumeration.
-4. Discovered `/assets` directory.
-5. HTTP Basic Authentication prompt.
-6. Successful admin authentication.
-7. Web application file upload page.
-8. PHP extension restriction.
-9. PHTML file upload.
-10. Uploaded files directory listing.
-11. Netcat reverse shell listener.
-12. Successful reverse shell connection.
-13. Initial www-data shell.
-14. Python TTY upgrade.
-15. Sudo permission enumeration.
-16. Sed sudo misconfiguration.
-17. Successful john user access.
-18. LXD group membership.
-19. LXC container enumeration.
-20. LXD ignite container configuration.
-21. Privileged container identification.
-22. Host filesystem mounted at `/mnt/root`.
-23. Host filesystem enumeration.
-24. Root identity verification.
-25. Final flag discovery.
-
-## 📚 Key Skills Demonstrated
+## Key Skills Demonstrated
 
 - Network Enumeration
 - Nmap Port Scanning
@@ -557,7 +527,7 @@ Recommended evidence to include in the GitHub repository:
 - Post-Exploitation
 - Security Documentation
 
-## ⚠️ Security Findings
+##  Security Findings
 
 | Finding | Security Impact |
 |---|---|
@@ -570,15 +540,3 @@ Recommended evidence to include in the GitHub repository:
 | Privileged LXD container | Can increase the risk of host-level compromise. |
 | Host root filesystem mounted inside container | Exposes sensitive host files and directories. |
 | Insecure container configuration | Can allow complete host compromise. |
-
-## ⚠️ Disclaimer
-
-This project was performed in a controlled cybersecurity training environment for educational purposes.
-
-All security testing should be conducted only on systems you own or have explicit authorization to assess.
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
