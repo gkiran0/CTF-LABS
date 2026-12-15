@@ -1,12 +1,12 @@
 # HUSTLE – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Hustle is a hands-on Linux penetration testing lab focused on network enumeration, UDP service discovery, TFTP enumeration, port knocking, web application exploitation, SSH tunneling, Linux privilege enumeration, and privilege escalation through misconfigured sudo permissions.
 
 The objective was to identify exposed UDP services, retrieve and analyze a configuration file, discover a hidden port-knocking sequence, gain initial access through an OpenNetAdmin vulnerability, identify an internal SSH service, extract and crack an SSH private key passphrase, establish SSH access as the chris user, investigate sudo privileges, and obtain root access.
 
-## 🎯 Objectives
+## Objectives
 
 - Identify network protocols and available services.
 - Perform UDP port scanning and service enumeration.
@@ -27,7 +27,7 @@ The objective was to identify exposed UDP services, retrieve and analyze a confi
 - Perform privilege escalation using Perl.
 - Obtain root access and retrieve the final flag.
 
-## 🖥️ Lab Information
+## Lab Information
 
 | Detail | Information |
 |---|---|
@@ -46,7 +46,7 @@ The objective was to identify exposed UDP services, retrieve and analyze a confi
 | Privilege Escalation | Sudo Misconfiguration – Perl |
 | Final Access | Root |
 
-## 🛠️ Tools Used
+## Tools Used
 
 - Nmap – Network and port scanning
 - TFTP – File retrieval from the TFTP service
@@ -64,7 +64,7 @@ The objective was to identify exposed UDP services, retrieve and analyze a confi
 - Perl – Privilege escalation analysis
 - Linux Commands – User and system enumeration
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Network Enumeration – Nmap
 
@@ -456,40 +456,7 @@ cat flag.txt
 
 The final flag was successfully retrieved.
 
-## 📸 Screenshots
-
-Recommended evidence to include in the GitHub repository:
-
-1. Nmap protocol scan using `-sO`.
-2. UDP port scan showing ports 68 and 69.
-3. TFTP service enumeration.
-4. TFTP connection and `config.txt` retrieval.
-5. Brainfuck code inside `config.txt`.
-6. Brainfuck program output showing the port-knocking sequence.
-7. Successful port-knocking execution.
-8. Nmap scan showing port 80 accessible.
-9. Initial OpenNetAdmin webpage.
-10. OpenNetAdmin `/ona/` login page.
-11. OpenNetAdmin version identification (18.1.1).
-12. Metasploit module selection and configuration.
-13. Successful Meterpreter session.
-14. Shell access and Python TTY upgrade.
-15. Netstat output showing loopback SSH.
-16. SSH remote port forwarding configuration.
-17. Nmap scan showing forwarded port 222.
-18. LinPEAS execution.
-19. LinPEAS output showing the chris username and SSH private key.
-20. Extracted SSH private key.
-21. ssh-keygen passphrase verification.
-22. ssh2john hash extraction.
-23. John the Ripper passphrase recovery.
-24. Successful SSH authentication as chris.
-25. Sudo privilege enumeration.
-26. Perl privilege escalation.
-27. Root access verification.
-28. Final flag discovery.
-
-## 📚 Key Skills Demonstrated
+## Key Skills Demonstrated
 
 - Network Protocol Enumeration
 - UDP Port Scanning
@@ -530,15 +497,5 @@ Recommended evidence to include in the GitHub repository:
 | Exposed SSH private key | May allow unauthorized account access if the key is compromised. |
 | Weak SSH key passphrase | Allows offline passphrase recovery through password auditing. |
 | Unrestricted sudo access to Perl | May allow privilege escalation to root. |
-
-## ⚠️ Disclaimer
-
-This project was performed in a controlled cybersecurity training environment for educational purposes.
-
-All security testing should be conducted only on systems you own or have explicit authorization to assess.
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
 
 Aspiring Cybersecurity Professional | VAPT | Linux Security
