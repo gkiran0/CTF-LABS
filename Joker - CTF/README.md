@@ -1,12 +1,12 @@
 # JOKER – Cybersecurity Lab
 
-## 📌 Overview
+##  Overview
 
 Joker is a hands-on Linux penetration testing lab focused on network enumeration, SMB service discovery, FTP service analysis, vulnerability research, and remote code execution through a backdoored version of ProFTPD.
 
 The objective was to identify exposed network services, enumerate SSH and Samba, investigate the non-standard FTP service running on port 2021, identify the ProFTPD 1.3.3c compromised-source backdoor, exploit the vulnerability using a specially crafted FTP command, obtain direct root shell access, and retrieve the final flag.
 
-## 🎯 Objectives
+##  Objectives
 
 - Identify open ports and running services.
 - Perform network and service version enumeration using Nmap.
@@ -24,7 +24,7 @@ The objective was to identify exposed network services, enumerate SSH and Samba,
 - Navigate to the root directory.
 - Retrieve the final flag.
 
-## 🖥️ Lab Information
+##  Lab Information
 
 | Detail | Information |
 |---|---|
@@ -48,7 +48,7 @@ The objective was to identify exposed network services, enumerate SSH and Samba,
 | Final Access | Root |
 | Final Flag | bb1c2ff8892e4f426c25582ba317b400 |
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - Nmap – Network and port scanning
 - SMB – Samba service enumeration
@@ -61,7 +61,7 @@ The objective was to identify exposed network services, enumerate SSH and Samba,
 - whoami – User identity verification
 - id – Privilege verification
 
-## 🔍 Methodology
+##  Methodology
 
 ### 1. Network Enumeration – Nmap
 
@@ -283,28 +283,7 @@ bb1c2ff8892e4f426c25582ba317b400
 
 The final flag was successfully retrieved.
 
-## 📸 Screenshots
-
-Recommended evidence to include in the GitHub repository:
-
-1. Nmap network scan.
-2. Open ports and service version identification.
-3. SMB service enumeration.
-4. Samba guest access identification.
-5. ProFTPD 1.3.3c service identification.
-6. Exploit-DB vulnerability information.
-7. ProFTPD compromised-source backdoor documentation.
-8. Netcat connection to port 2021.
-9. ProFTPD service banner.
-10. `HELP ACIDBITCHEZ` command execution.
-11. Successful root shell access.
-12. uname -a output.
-13. whoami output showing root.
-14. id command showing UID 0.
-15. Root directory enumeration.
-16. Final flag discovery.
-
-## 📚 Key Skills Demonstrated
+##  Key Skills Demonstrated
 
 - Network Enumeration
 - Nmap Port Scanning
@@ -329,7 +308,7 @@ Recommended evidence to include in the GitHub repository:
 - Post-Exploitation
 - Security Documentation
 
-## ⚠️ Security Findings
+##  Security Findings
 
 | Finding | Security Impact |
 |---|---|
@@ -339,15 +318,3 @@ Recommended evidence to include in the GitHub repository:
 | Vulnerable ProFTPD 1.3.3c installation | The compromised-source backdoor may allow remote code execution. |
 | Backdoor accessible without authentication | Allows an unauthenticated attacker to trigger the backdoor. |
 | FTP backdoor provides root access | Results in complete system compromise. |
-
-## ⚠️ Disclaimer
-
-This project was performed in a controlled cybersecurity training environment for educational purposes.
-
-All security testing should be conducted only on systems you own or have explicit authorization to assess.
-
-## 👨‍💻 Author
-
-**Kiran Ginjupalli**
-
-Aspiring Cybersecurity Professional | VAPT | Linux Security
